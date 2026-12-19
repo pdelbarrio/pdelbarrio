@@ -1,31 +1,59 @@
-### Hi, I'm Pablo! 👋
 
-## Software Developer from Barcelona 👨🏼‍💻
+# Hi, I'm Pablo del Barrio 👋
 
-- 📫 How to reach me: [pablodbb@gmail.com](mailto:pablodbb@gmail.com)
-- My portfolio ➡️ [pablodelbarrio.es](https://pablodelbarrio.es)
-- 📱 My latest project is **atbcn.info**, a highly useful collaborative event agenda application, built with the latest version of Next.js, leveraging React Server Components, Tailwind for styling, and integrated with Supabase as a database, eliminating the need for a traditional backend. You can check it out [here](https://atbcn.info/).
+### Software Development · Application Support · Systems Integration
 
-  <img src="https://res.cloudinary.com/getoutbcn/image/upload/w_400/v1694022411/portfolio/projects/atbcnMOCK_znpbvs.png" alt="Event Agenda App" width="40%">
+📍 Barcelona, Spain
 
-- Currently, I'm diving deeper into React and refreshing my knowledge in React Native, focusing on best practices and exploring new techniques. You can check out my projects on this GitHub.
+[![Portfolio](https://img.shields.io/badge/Portfolio-pablodelbarrio.es-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pablodelbarrio.es)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-del-barrio/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pablodbb@gmail.com)
 
-[![LinkedIn](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/pablo-del-barrio/)
+## About me
 
-<br/>
-<br/>
+IT professional with over ten years of experience in technical support, 
+software development, and B2B systems integration.
 
+I enjoy solving technical problems, building practical applications and 
+working across different technologies and environments.
 
+I integrate AI into my professional workflows to streamline software 
+development, troubleshoot complex technical issues and work effectively 
+across different technology stacks.
 
+I'm particularly interested in AI-assisted software engineering, agentic 
+development and emerging methodologies such as Spec-Driven Development (SDD).
 
-<!-- [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=pdelbarrio&show_icons=true&theme=highcontrast)](https://github.com/anuraghazra/github-readme-stats)
+Currently expanding my knowledge in cybersecurity and mobile development.
 
+## Technologies & Tools
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pdelbarrio&show_icons=true&theme=highcontrast)](https://github.com/anuraghazra/github-readme-stats) -->
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | JavaScript, TypeScript, React, Next.js, Tailwind CSS |
+| Mobile | React Native, Expo |
+| Backend & Databases | Node.js, Express, Supabase, PostgreSQL, SQL Server |
+| Enterprise Applications | IBM Sterling B2B Integrator, C#, ASP.NET, XML, EDI |
+| AI & Agentic Development | ChatGPT, OpenCode, AI Coding Agents |
+| Development Practices | TDD, BDD, exploring Spec-Driven Development (SDD) |
+| Tools | Git, GitHub, Jira, Vercel |
 
-<!-- <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=pdelbarrio&show_icons=true&theme=highcontrast" />
+## Featured Project
+
+### [atbcn.info](https://atbcn.info/) — Barcelona Cultural Events
+
+A collaborative cultural events platform designed to discover and share 
+events happening across Barcelona.
+
+Built with **Next.js, React Server Components, TypeScript, Tailwind CSS 
+and Supabase**.
+
+<a href="https://atbcn.info/">
+  <img src="https://res.cloudinary.com/getoutbcn/image/upload/w_400/v1694022411/portfolio/projects/atbcnMOCK_znpbvs.png" alt="atbcn.info application preview" width="320">
 </a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pdelbarrio&show_icons=true&theme=highcontrast" />
-</a> -->
+
+[Visit project →](https://atbcn.info/)
+
+---
+
+More about my experience and projects at **[pablodelbarrio.es](https://pablodelbarrio.es)**.
